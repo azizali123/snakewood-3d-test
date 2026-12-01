@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Snakewood 3D — Erken Erişim & Ücretsiz Test Kodu</title>
+  <meta name="description" content="Snakewood 3D: Tilt & Break kapalı test grubuna katıl, ücretsiz Google Play promosyon kodunu anında al ve oyunu dene.">
+  <meta name="theme-color" content="#0b0f19">
+  <link rel="icon" type="image/png" href="./logo.png">
+
+  <!-- =====================================================================
+       WhatsApp / Telegram / X / LinkedIn Zengin Paylaşım Kartı (Open Graph)
+       ===================================================================== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="artucLABS — Snakewood 3D">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://azizali123.github.io/snakewood-3d-test/">
+  <meta property="og:title" content="Snakewood 3D — Kapalı Test Daveti & Ücretsiz Promosyon Kodu">
+  <meta property="og:description" content="Test grubuna katıl, ücretsiz Google Play promosyon kodunu anında kopyala ve Snakewood 3D: Tilt & Break'i erken erişimde dene.">
+  <meta property="og:image" content="https://azizali123.github.io/snakewood-3d-test/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="571">
+  <meta property="og:image:alt" content="Snakewood 3D: Tilt & Break — artucLABS">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Snakewood 3D — Kapalı Test Daveti & Ücretsiz Promosyon Kodu">
+  <meta name="twitter:description" content="Test grubuna katıl, ücretsiz Google Play promosyon kodunu anında al ve Snakewood 3D'yi erken erişimde dene.">
+  <meta name="twitter:image" content="https://azizali123.github.io/snakewood-3d-test/og-cover.jpg">
+
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-glow-1: rgba(56, 189, 248, 0.14);
+      --bg-glow-2: rgba(251, 191, 36, 0.12);
+      --card: rgba(20, 27, 45, 0.90);
+      --card-elevated: rgba(26, 36, 58, 0.94);
+      --border: rgba(148, 163, 184, 0.18);
+      --border-strong: rgba(56, 189, 248, 0.45);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-hover: #0ea5e9;
+      --accent: #fbbf24;
+      --success: #10b981;
+      --danger: #f87171;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.65);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 10%, var(--bg-glow-1), transparent 45%),
+        radial-gradient(circle at 85% 18%, var(--bg-glow-2), transparent 42%);
+      line-height: 1.55;
+      padding: 20px 14px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Üst bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      gap: 12px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 14px 6px 8px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand-pill img {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-toggle button.active {
+      background: var(--primary);
+      color: #06131f;
+    }
+
+    /* Hero kartı */
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(16px);
+      margin-bottom: 18px;
+    }
+
+    .hero-cover {
+      width: 100%;
+      aspect-ratio: 1024 / 571;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--border);
+      background: #0f172a;
+    }
+
+    .hero-body {
+      padding: 20px 22px 22px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 5vw, 28px);
+      letter-spacing: -0.4px;
+      line-height: 1.25;
+    }
+
+    .hero p {
+      margin: 0 0 14px;
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+
+    .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.10);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: #bae6fd;
+    }
+
+    .chip.gold {
+      background: rgba(251, 191, 36, 0.10);
+      border-color: rgba(251, 191, 36, 0.28);
+      color: #fde68a;
+    }
+
+    .chip.green {
+      background: rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.30);
+      color: #a7f3d0;
+    }
+
+    .chip.red {
+      background: rgba(248, 113, 113, 0.14);
+      border-color: rgba(248, 113, 113, 0.35);
+      color: #fecaca;
+    }
+
+    /* Adım kartları */
+    .step-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(16px);
+      transition: border-color 0.25s ease;
+    }
+
+    .step-card.highlight {
+      border-color: var(--border-strong);
+    }
+
+    .step-card.completed {
+      border-color: rgba(16, 185, 129, 0.45);
+    }
+
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #38bdf8, #0284c7);
+      color: #04131f;
+      font-weight: 800;
+      font-size: 15px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .step-card.completed .step-num {
+      background: linear-gradient(135deg, #34d399, #059669);
+      color: #022014;
+    }
+
+    .step-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .step-desc {
+      margin: 0 0 14px;
+      color: #cbd5e1;
+      font-size: 14.5px;
+    }
+
+    /* Uyarı / ipucu kutusu */
+    .notice {
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.28);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: #fef3c7;
+      margin: 12px 0 14px;
+    }
+
+    .notice strong {
+      color: #fde68a;
+    }
+
+    .notice.info {
+      background: rgba(56, 189, 248, 0.08);
+      border-color: rgba(56, 189, 248, 0.25);
+      border-left-color: var(--primary);
+      color: #e0f2fe;
+    }
+
+    .notice.error {
+      background: rgba(248, 113, 113, 0.10);
+      border-color: rgba(248, 113, 113, 0.35);
+      border-left-color: var(--danger);
+      color: #fee2e2;
+    }
+
+    /* Butonlar */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 18px;
+      border-radius: var(--radius-md);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+      width: 100%;
+    }
+
+    .btn:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #0284c7);
+      color: #031524;
+      box-shadow: 0 8px 24px -6px rgba(56, 189, 248, 0.45);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      filter: brightness(1.07);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fbbf24, #d97706);
+      color: #1f1202;
+      box-shadow: 0 8px 24px -6px rgba(251, 191, 36, 0.45);
+    }
+
+    .btn-gold:hover:not(:disabled) {
+      filter: brightness(1.06);
+    }
+
+    .btn-success {
+      background: linear-gradient(135deg, #34d399, #059669);
+      color: #032115;
+      box-shadow: 0 8px 24px -6px rgba(16, 185, 129, 0.45);
+    }
+
+    .btn-secondary {
+      background: rgba(148, 163, 184, 0.12);
+      border-color: rgba(148, 163, 184, 0.28);
+      color: var(--text);
+      font-size: 14px;
+      padding: 11px 16px;
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: rgba(148, 163, 184, 0.20);
+    }
+
+    .btn-danger-ghost {
+      background: rgba(248, 113, 113, 0.08);
+      border-color: rgba(248, 113, 113, 0.30);
+      color: #fecaca;
+      font-size: 13.5px;
+      padding: 10px 14px;
+    }
+
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: rgba(248, 113, 113, 0.16);
+    }
+
+    /* Form alanları */
+    .field-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #e2e8f0;
+      margin-bottom: 6px;
+    }
+
+    .text-input {
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(148, 163, 184, 0.30);
+      background: rgba(11, 15, 25, 0.85);
+      color: var(--text);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .text-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.20);
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 14px 0 16px;
+      cursor: pointer;
+      font-size: 14px;
+      color: #e2e8f0;
+      user-select: none;
+    }
+
+    .checkbox-row input {
+      margin-top: 3px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    /* Kod gösterim kutusu */
+    .code-panel {
+      background: rgba(11, 15, 25, 0.90);
+      border: 1.5px dashed rgba(251, 191, 36, 0.55);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      text-align: center;
+      margin: 14px 0;
+    }
+
+    .code-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .code-value {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: clamp(17px, 4.6vw, 23px);
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      color: #fde68a;
+      word-break: break-all;
+      user-select: all;
+      margin-bottom: 14px;
+    }
+
+    .howto-list {
+      margin: 14px 0 16px;
+      padding-left: 20px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+
+    .howto-list li {
+      margin-bottom: 6px;
+    }
+
+    .howto-list strong {
+      color: var(--text);
+    }
+
+    .replace-box {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .confirm-inline {
+      background: rgba(248, 113, 113, 0.08);
+      border: 1px solid rgba(248, 113, 113, 0.30);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: #fee2e2;
+    }
+
+    .confirm-inline .btn-row {
+      margin-top: 10px;
+    }
+
+    .confirm-inline .btn {
+      width: auto;
+      flex: 1 1 130px;
+      padding: 9px 14px;
+      font-size: 13.5px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Alt bilgi */
+    .footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 22px;
+    }
+
+    .footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    /* Bildirim (Toast) */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(120%);
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      z-index: 9999;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+      opacity: 0;
+      max-width: calc(100vw - 28px);
+      text-align: center;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .toast.success {
+      border-color: rgba(16, 185, 129, 0.65);
+      background: #052e22;
+      color: #d1fae5;
+    }
+
+    .toast.error {
+      border-color: rgba(248, 113, 113, 0.65);
+      background: #3b0d14;
+      color: #fee2e2;
+    }
+
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2.5px solid rgba(3, 21, 36, 0.25);
+      border-top-color: currentColor;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @media (min-width: 540px) {
+      .btn-row.two-col .btn {
+        width: auto;
+        flex: 1 1 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Üst Çubuk -->
+    <div class="topbar">
+      <div class="brand-pill">
+        <img src="./logo.png" alt="Snakewood 3D Logo">
+        <span>artucLABS · Snakewood 3D</span>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" id="btnLangTr" class="active">TR</button>
+        <button type="button" id="btnLangEn">EN</button>
+      </div>
+    </div>
+
+    <!-- Kapak Kartı -->
+    <section class="hero">
+      <img class="hero-cover" src="./og-cover.jpg" alt="Snakewood 3D: Tilt & Break">
+      <div class="hero-body">
+        <h1 data-i18n="heroTitle">Snakewood 3D Erken Erişim Test Daveti</h1>
+        <p data-i18n="heroSubtitle">
+          Aşağıdaki 3 adımı izleyerek test grubuna katılabilir, sana özel ücretsiz Google Play promosyon kodunu kopyalayıp oyunu hemen indirebilirsin.
+        </p>
+        <div class="meta-chips">
+          <span class="chip gold" data-i18n="chipDeadline">Kod geçerlilik son günü: 1 Şubat</span>
+          <span class="chip" id="statusChip" data-i18n="chipChecking">Kod havuzu kontrol ediliyor...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADIM 1: GOOGLE GROUPS -->
+    <section class="step-card highlight" id="step1Card">
+      <div class="step-header">
+        <div class="step-num" id="step1Num">1</div>
+        <h2 class="step-title" data-i18n="step1Title">Test Grubuna Katıl (Google Groups)</h2>
+      </div>
+      <p class="step-desc" data-i18n="step1Desc">
+        Google Play erken erişim sayfasının açılması için önce Google Play'de kullandığın Gmail hesabıyla test grubumuza katılman gerekir.
+      </p>
+
+      <div class="btn-row two-col">
+        <a id="btnGroupLogin" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btnJoinGroup">
+          Google ile Giriş Yap &amp; Gruba Katıl
+        </a>
+        <a id="btnGroupDirect" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btnReopenGroup">
+          Oturum Açtım, Grup Sayfasını Tekrar Aç
+        </a>
+      </div>
+
+      <div class="notice" data-i18n-html="step1Notice">
+        <strong>Önemli ipucu:</strong> İlk kez oturum açtığında Google seni <em>"Henüz herhangi bir gruba üye değilsiniz"</em> ekranına yönlendirebilir. Oturum açtıktan sonra bu sayfaya dönüp <strong>"Oturum Açtım, Grup Sayfasını Tekrar Aç"</strong> butonuna 1 kez daha dokunman yeterlidir — doğrudan <strong>Gruba Katıl</strong> butonu açılacaktır.
+      </div>
+    </section>
+
+    <!-- ADIM 2: KOD TALEP ET -->
+    <section class="step-card" id="step2Card">
+      <div class="step-header">
+        <div class="step-num" id="step2Num">2</div>
+        <h2 class="step-title" data-i18n="step2Title">Ücretsiz Promosyon Kodunu Al</h2>
+      </div>
+      <p class="step-desc" data-i18n="step2Desc">
+        Gruba katıldığın Gmail adresini gir. Havuzdan yalnızca sana özel rastgele bir kod ayrılır; sayfayı yenilesen bile kendi kodunu kaybetmezsin.
+      </p>
+
+      <form id="claimForm" novalidate>
+        <label class="field-label" for="emailInput" data-i18n="emailLabel">Google Play / Gmail E-posta Adresin</label>
+        <input
+          type="email"
+          id="emailInput"
+          class="text-input"
+          autocomplete="email"
+          placeholder="ornek@gmail.com"
+          required
+        >
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="joinedCheck">
+          <span data-i18n="joinedCheckText">Yukarıdaki Google test grubuna katıldım (Gruba Katıl butonuna bastım).</span>
+        </label>
+
+        <div id="formError" class="notice error hidden"></div>
+
+        <button type="submit" id="btnClaim" class="btn btn-gold" data-i18n="btnClaimCode">
+          Ücretsiz Promosyon Kodumu Ver
+        </button>
+      </form>
+    </section>
+
+    <!-- ADIM 3: KODU KOPYALA VE İNDİR -->
+    <section class="step-card hidden" id="step3Card">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <h2 class="step-title" data-i18n="step3Title">Kodu Kopyala ve Google Play'den İndir</h2>
+      </div>
+
+      <div id="assignedInfo" class="notice info hidden"></div>
+
+      <div class="code-panel">
+        <div class="code-label" data-i18n="codeBoxLabel">SANA ÖZEL GOOGLE PLAY PROMOSYON KODU</div>
+        <div class="code-value" id="promoCodeDisplay">—</div>
+        <div class="btn-row two-col">
+          <button type="button" id="btnCopyCode" class="btn btn-gold" data-i18n="btnCopy">
+            Kodu Kopyala
+          </button>
+          <a id="btnPlayStore" class="btn btn-success" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btnOpenPlay">
+            Google Play Sayfasına Git
+          </a>
+        </div>
+      </div>
+
+      <a id="btnDirectRedeem" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btnDirectRedeem">
+        Alternatif: Kodu Google Play'de Doğrudan Tanımla (Redeem)
+      </a>
+
+      <ol class="howto-list" data-i18n-html="howtoSteps">
+        <li>Yukarıdaki <strong>Kodu Kopyala</strong> butonuna bas.</li>
+        <li><strong>Google Play Sayfasına Git</strong> butonuna dokun (gruba katıldığın Google hesabıyla açık olmalı).</li>
+        <li><strong>Satın Al</strong> butonuna bas → ödeme yöntemini seç → alttaki <strong>Kodu Kullan (Redeem / Gift Code)</strong> alanına dokun.</li>
+        <li>Kopyaladığın kodu yapıştırıp onayla; oyun ücretsiz olarak hesabına tanımlanır ve indirilir.</li>
+      </ol>
+
+      <div class="replace-box">
+        <button type="button" id="btnAskReplace" class="btn btn-danger-ghost" data-i18n="btnCodeUsed">
+          Bu kod kullanılmış veya çalışmadı mı? Yeni kod talep et
+        </button>
+
+        <div id="replaceConfirmBox" class="confirm-inline hidden">
+          <div id="replaceConfirmText"></div>
+          <div class="btn-row">
+            <button type="button" id="btnConfirmReplace" class="btn btn-gold" data-i18n="btnConfirmReplaceYes">
+              Evet, Yeni Kod Ver
+            </button>
+            <button type="button" id="btnCancelReplace" class="btn btn-secondary" data-i18n="btnCancel">
+              Vazgeç
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Snakewood 3D: Tilt &amp; Break · © 2026-2027 Aziz Ali Artuç (artucLABS)</div>
+      <div style="margin-top:4px;">
+        <span data-i18n="supportPrefix">Sorun yaşarsan bize yaz:</span>
+        <a href="mailto:destek.artuclabs@azizaliartuc.com">destek.artuclabs@azizaliartuc.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    'use strict';
+
+    // =========================================================================
+    // [TR] YAPILANDIRMA — Yalnızca API_URL satırını kendi Apps Script URL'nle değiştir
+    // [EN] CONFIGURATION — Replace API_URL with your deployed Apps Script /exec URL
+    // =========================================================================
+    const APP_CONFIG = {
+      API_URL: 'https://script.google.com/macros/s/AKfycbywJ1dbllFoKqGCjWRa95cJpVjHi4mVeqOH8FHt-01ij039FA94NJ63dZVQzPyFJMKw/exec',
+      GOOGLE_GROUP_URL: 'https://groups.google.com/g/snakewood-3d-test',
+      PLAY_STORE_URL: 'https://play.google.com/store/apps/details?id=com.artuclabs.snakewood&hl=en-US&ah=m-Uji-GCFizcDizXrEHc5hcYyQA',
+      SUPPORT_EMAIL: 'destek.artuclabs@azizaliartuc.com',
+      FETCH_TIMEOUT_MS: 15000,
+      STORAGE_KEY: 'snakewood3d_promo_portal_v1'
+    };
+
+    const GROUP_ACCOUNT_CHOOSER_URL =
+      'https://accounts.google.com/AccountChooser?continue=' +
+      encodeURIComponent(APP_CONFIG.GOOGLE_GROUP_URL);
+
+    // =========================================================================
+    // [TR] Çift Dilli Arayüz Metinleri (TR / EN)
+    // =========================================================================
+    const I18N = {
+      tr: {
+        heroTitle: 'Snakewood 3D Erken Erişim Test Daveti',
+        heroSubtitle: 'Aşağıdaki 3 adımı izleyerek test grubuna katılabilir, sana özel ücretsiz Google Play promosyon kodunu kopyalayıp oyunu hemen indirebilirsin.',
+        chipDeadline: 'Kod geçerlilik son günü: 1 Şubat',
+        chipChecking: 'Kod havuzu kontrol ediliyor...',
+        chipAvailable: (n) => `Dağıtıma açık kod: ${n}`,
+        chipOutOfCodes: 'Tüm promosyon kodları tükendi',
+        chipExpired: 'Promosyon dönemi sona erdi',
+        chipSetupNeeded: 'Kurulum bekleniyor (API_URL girilmedi)',
+        step1Title: 'Test Grubuna Katıl (Google Groups)',
+        step1Desc: "Google Play erken erişim sayfasının açılması için önce Google Play'de kullandığın Gmail hesabıyla test grubumuza katılman gerekir.",
+        btnJoinGroup: 'Google ile Giriş Yap & Gruba Katıl',
+        btnReopenGroup: 'Oturum Açtım, Grup Sayfasını Tekrar Aç',
+        step1Notice: '<strong>Önemli ipucu:</strong> İlk kez oturum açtığında Google seni <em>"Henüz herhangi bir gruba üye değilsiniz"</em> ekranına yönlendirebilir. Oturum açtıktan sonra bu sayfaya dönüp <strong>"Oturum Açtım, Grup Sayfasını Tekrar Aç"</strong> butonuna 1 kez daha dokunman yeterlidir — doğrudan <strong>Gruba Katıl</strong> butonu açılacaktır.',
+        step2Title: 'Ücretsiz Promosyon Kodunu Al',
+        step2Desc: 'Gruba katıldığın Gmail adresini gir. Havuzdan yalnızca sana özel rastgele bir kod ayrılır; sayfayı yenilesen bile kendi kodunu kaybetmezsin.',
+        emailLabel: 'Google Play / Gmail E-posta Adresin',
+        emailPlaceholder: 'ornek@gmail.com',
+        joinedCheckText: 'Yukarıdaki Google test grubuna katıldım (Gruba Katıl butonuna bastım).',
+        btnClaimCode: 'Ücretsiz Promosyon Kodumu Ver',
+        btnClaimLoading: 'Kodun hazırlanıyor...',
+        step3Title: "Kodu Kopyala ve Google Play'den İndir",
+        codeBoxLabel: 'SANA ÖZEL GOOGLE PLAY PROMOSYON KODU',
+        btnCopy: 'Kodu Kopyala',
+        btnCopied: 'Kopyalandı!',
+        btnOpenPlay: 'Google Play Sayfasına Git',
+        btnDirectRedeem: "Alternatif: Kodu Google Play'de Doğrudan Tanımla (Redeem)",
+        howtoSteps: '<li>Yukarıdaki <strong>Kodu Kopyala</strong> butonuna bas.</li><li><strong>Google Play Sayfasına Git</strong> butonuna dokun (gruba katıldığın Google hesabıyla açık olmalı).</li><li><strong>Satın Al</strong> butonuna bas → ödeme yöntemini seç → alttaki <strong>Kodu Kullan (Redeem / Gift Code)</strong> alanına dokun.</li><li>Kopyaladığın kodu yapıştırıp onayla; oyun ücretsiz olarak hesabına tanımlanır ve indirilir.</li>',
+        btnCodeUsed: 'Bu kod kullanılmış veya çalışmadı mı? Yeni kod talep et',
+        btnConfirmReplaceYes: 'Evet, Yeni Kod Ver',
+        btnReplaceLoading: 'Yeni kod hazırlanıyor...',
+        btnCancel: 'Vazgeç',
+        supportPrefix: 'Sorun yaşarsan bize yaz:',
+        errNeedJoinCheck: 'Lütfen önce 1. adımdan test grubuna katılıp onay kutusunu işaretle.',
+        errInvalidEmail: 'Lütfen geçerli bir e-posta adresi gir (örn. ornek@gmail.com).',
+        errApiNotConfigured: 'Sistem kurulumu henüz tamamlanmamış (index.html içindeki API_URL ayarlanmalı).',
+        errExpired: 'Promosyon kodu kullanım süresi (1 Şubat) sona erdi.',
+        errOutOfCodes: 'Üzgünüz, havuzdaki tüm promosyon kodları tükendi. Destek için bize e-posta gönderebilirsin.',
+        errReplaceLimit: (max) => `Bu e-posta adresi için maksimum yenileme hakkına (${max}) ulaşıldı. Yardım için destek e-postamızdan bize ulaşabilirsin.`,
+        errGeneric: 'Bağlantı sırasında bir sorun oluştu. Lütfen birkaç saniye sonra tekrar dene.',
+        toastCodeReady: 'Promosyon kodun hazır! Kopyalayıp Google Play’de kullanabilirsin.',
+        toastExistingCode: 'Bu e-posta için daha önce ayrılan kodun geri yüklendi.',
+        toastReplaced: 'Eski kod işaretlendi ve yeni promosyon kodun tanımlandı!',
+        toastCopied: 'Promosyon kodu panoya kopyalandı!',
+        toastCopyFallback: 'Kod seçildi — kopyalamak için Ctrl+C veya dokunup Kopyala yap.',
+        infoAssignedNew: 'Kodun ayrıldı ve yalnızca senin e-postana tanımlandı.',
+        infoAssignedExisting: 'Bu e-posta adresine daha önce ayrılan aktif kodun gösteriliyor.',
+        infoAssignedReplaced: 'Önceki kod geçersiz olarak kaydedildi; yeni kodun yukarıda hazır.',
+        replaceConfirmMsg: (left, max) => `Eski kodun "kullanılmış/çalışmadı" olarak işaretlenecek ve sana yeni bir rastgele kod verilecek. Kalan yenileme hakkın: <strong>${left} / ${max}</strong>.`
+      },
+      en: {
+        heroTitle: 'Snakewood 3D Early Access Tester Invite',
+        heroSubtitle: 'Follow the 3 steps below to join our test group, copy your free Google Play promo code, and download the game.',
+        chipDeadline: 'Valid until: February 1',
+        chipChecking: 'Checking promo code pool...',
+        chipAvailable: (n) => `Available codes: ${n}`,
+        chipOutOfCodes: 'All promo codes have been claimed',
+        chipExpired: 'Promo period has ended',
+        chipSetupNeeded: 'Setup pending (API_URL not configured)',
+        step1Title: 'Join the Test Group (Google Groups)',
+        step1Desc: 'To access the Google Play early access listing, join our Google Group using your Google Play Gmail account.',
+        btnJoinGroup: 'Sign in with Google & Join Group',
+        btnReopenGroup: 'Signed In — Reopen Group Page',
+        step1Notice: '<strong>Important tip:</strong> On first sign-in, Google may land on an empty <em>"You are not a member of any groups yet"</em> screen. Simply return here and tap <strong>"Signed In — Reopen Group Page"</strong> once — the <strong>Join Group</strong> button will appear directly.',
+        step2Title: 'Claim Your Free Promo Code',
+        step2Desc: 'Enter the Gmail address you joined with. A unique code is reserved for you and restored even if you refresh this page.',
+        emailLabel: 'Your Google Play / Gmail Address',
+        emailPlaceholder: 'you@gmail.com',
+        joinedCheckText: 'I joined the Google test group above.',
+        btnClaimCode: 'Get My Free Promo Code',
+        btnClaimLoading: 'Preparing your code...',
+        step3Title: 'Copy Code & Download on Google Play',
+        codeBoxLabel: 'YOUR UNIQUE GOOGLE PLAY PROMO CODE',
+        btnCopy: 'Copy Code',
+        btnCopied: 'Copied!',
+        btnOpenPlay: 'Open Google Play Store',
+        btnDirectRedeem: 'Alternative: Redeem Code Directly on Google Play',
+        howtoSteps: '<li>Tap <strong>Copy Code</strong> above.</li><li>Tap <strong>Open Google Play Store</strong> (make sure you use the same Google account).</li><li>Tap <strong>Buy</strong> → open payment methods → select <strong>Redeem code</strong>.</li><li>Paste your code and confirm to download the game for free.</li>',
+        btnCodeUsed: 'Code already used or invalid? Request a new code',
+        btnConfirmReplaceYes: 'Yes, Issue New Code',
+        btnReplaceLoading: 'Assigning new code...',
+        btnCancel: 'Cancel',
+        supportPrefix: 'Need help? Contact us:',
+        errNeedJoinCheck: 'Please join the test group in Step 1 and tick the confirmation box.',
+        errInvalidEmail: 'Please enter a valid email address (e.g. you@gmail.com).',
+        errApiNotConfigured: 'Portal backend is not configured yet (set API_URL in index.html).',
+        errExpired: 'The promo code redemption window (February 1) has ended.',
+        errOutOfCodes: 'Sorry, all promo codes have been claimed. Please reach out via support email.',
+        errReplaceLimit: (max) => `Maximum replacement limit (${max}) reached for this email. Please contact support.`,
+        errGeneric: 'A connection error occurred. Please try again in a few seconds.',
+        toastCodeReady: 'Your promo code is ready! Copy it and redeem on Google Play.',
+        toastExistingCode: 'Your previously assigned code has been restored.',
+        toastReplaced: 'Previous code flagged and a fresh promo code has been issued!',
+        toastCopied: 'Promo code copied to clipboard!',
+        toastCopyFallback: 'Code selected — press Ctrl+C or tap Copy.',
+        infoAssignedNew: 'Your code is reserved exclusively for your email address.',
+        infoAssignedExisting: 'Showing the active promo code already assigned to this email.',
+        infoAssignedReplaced: 'Previous code marked as used; your replacement code is ready above.',
+        replaceConfirmMsg: (left, max) => `Your current code will be flagged as used/invalid and a new random code will be assigned. Remaining replacements: <strong>${left} / ${max}</strong>.`
+      }
+    };
+
+    // =========================================================================
+    // Uygulama Durumu (State)
+    // =========================================================================
+    const state = {
+      lang: 'tr',
+      email: '',
+      code: '',
+      replacementsUsed: 0,
+      maxReplacements: 2,
+      assignedMode: 'new', // 'new' | 'existing' | 'replaced'
+      poolStatus: { loaded: false, active: true, expired: false, remainingCount: null },
+      busy: false
+    };
+
+    // DOM Referansları
+    const el = {
+      btnLangTr: document.getElementById('btnLangTr'),
+      btnLangEn: document.getElementById('btnLangEn'),
+      statusChip: document.getElementById('statusChip'),
+      step1Card: document.getElementById('step1Card'),
+      step1Num: document.getElementById('step1Num'),
+      step2Card: document.getElementById('step2Card'),
+      step2Num: document.getElementById('step2Num'),
+      step3Card: document.getElementById('step3Card'),
+      btnGroupLogin: document.getElementById('btnGroupLogin'),
+      btnGroupDirect: document.getElementById('btnGroupDirect'),
+      claimForm: document.getElementById('claimForm'),
+      emailInput: document.getElementById('emailInput'),
+      joinedCheck: document.getElementById('joinedCheck'),
+      formError: document.getElementById('formError'),
+      btnClaim: document.getElementById('btnClaim'),
+      assignedInfo: document.getElementById('assignedInfo'),
+      promoCodeDisplay: document.getElementById('promoCodeDisplay'),
+      btnCopyCode: document.getElementById('btnCopyCode'),
+      btnPlayStore: document.getElementById('btnPlayStore'),
+      btnDirectRedeem: document.getElementById('btnDirectRedeem'),
+      btnAskReplace: document.getElementById('btnAskReplace'),
+      replaceConfirmBox: document.getElementById('replaceConfirmBox'),
+      replaceConfirmText: document.getElementById('replaceConfirmText'),
+      btnConfirmReplace: document.getElementById('btnConfirmReplace'),
+      btnCancelReplace: document.getElementById('btnCancelReplace'),
+      toast: document.getElementById('toast')
+    };
+
+    let toastTimer = null;
+
+    function t(key) {
+      return I18N[state.lang][key];
+    }
+
+    function showToast(message, variant = '') {
+      clearTimeout(toastTimer);
+      el.toast.textContent = message;
+      el.toast.className = 'toast show' + (variant ? ' ' + variant : '');
+      toastTimer = setTimeout(() => {
+        el.toast.classList.remove('show');
+      }, 3800);
+    }
+
+    function showFormError(msg) {
+      if (!msg) {
+        el.formError.classList.add('hidden');
+        el.formError.textContent = '';
+        return;
+      }
+      el.formError.textContent = msg;
+      el.formError.classList.remove('hidden');
+    }
+
+    function isApiConfigured() {
+      return Boolean(
+        APP_CONFIG.API_URL &&
+        APP_CONFIG.API_URL.startsWith('https://') &&
+        !APP_CONFIG.API_URL.includes('BURAYA_')
+      );
+    }
+
+    function applyTranslations() {
+      document.documentElement.lang = state.lang;
+      el.btnLangTr.classList.toggle('active', state.lang === 'tr');
+      el.btnLangEn.classList.toggle('active', state.lang === 'en');
+
+      document.querySelectorAll('[data-i18n]').forEach((node) => {
+        const key = node.getAttribute('data-i18n');
+        const val = I18N[state.lang][key];
+        if (typeof val === 'string') {
+          node.textContent = val;
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-html]').forEach((node) => {
+        const key = node.getAttribute('data-i18n-html');
+        const val = I18N[state.lang][key];
+        if (typeof val === 'string') {
+          node.innerHTML = val;
+        }
+      });
+
+      el.emailInput.placeholder = t('emailPlaceholder');
+      renderStatusChip();
+      if (state.code) {
+        renderAssignedPanel(false);
+      }
+    }
+
+    function renderStatusChip() {
+      if (!isApiConfigured()) {
+        el.statusChip.className = 'chip red';
+        el.statusChip.textContent = t('chipSetupNeeded');
+        return;
+      }
+      if (!state.poolStatus.loaded) {
+        el.statusChip.className = 'chip';
+        el.statusChip.textContent = t('chipChecking');
+        return;
+      }
+      if (state.poolStatus.expired) {
+        el.statusChip.className = 'chip red';
+        el.statusChip.textContent = t('chipExpired');
+        return;
+      }
+      if (state.poolStatus.remainingCount <= 0) {
+        el.statusChip.className = 'chip red';
+        el.statusChip.textContent = t('chipOutOfCodes');
+        return;
+      }
+      el.statusChip.className = 'chip green';
+      el.statusChip.textContent = t('chipAvailable')(state.poolStatus.remainingCount);
+    }
+
+    function markStep1Done() {
+      el.step1Card.classList.remove('highlight');
+      el.step1Card.classList.add('completed');
+      el.step1Num.textContent = '✓';
+      el.step2Card.classList.add('highlight');
+    }
+
+    function renderAssignedPanel(scrollToCard) {
+      el.step2Card.classList.remove('highlight');
+      el.step2Card.classList.add('completed');
+      el.step2Num.textContent = '✓';
+
+      el.step3Card.classList.remove('hidden');
+      el.step3Card.classList.add('highlight');
+      el.promoCodeDisplay.textContent = state.code;
+      el.btnPlayStore.href = APP_CONFIG.PLAY_STORE_URL;
+      el.btnDirectRedeem.href =
+        'https://play.google.com/redeem?code=' + encodeURIComponent(state.code);
+
+      el.assignedInfo.classList.remove('hidden');
+      if (state.assignedMode === 'replaced') {
+        el.assignedInfo.textContent = t('infoAssignedReplaced');
+      } else if (state.assignedMode === 'existing') {
+        el.assignedInfo.textContent = t('infoAssignedExisting');
+      } else {
+        el.assignedInfo.textContent = t('infoAssignedNew');
+      }
+
+      const left = Math.max(0, state.maxReplacements - state.replacementsUsed);
+      el.replaceConfirmText.innerHTML = t('replaceConfirmMsg')(left, state.maxReplacements);
+      el.btnAskReplace.disabled = left <= 0;
+      if (left <= 0) {
+        el.replaceConfirmBox.classList.add('hidden');
+      }
+
+      if (scrollToCard) {
+        el.step3Card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function saveLocalSession() {
+      try {
+        localStorage.setItem(
+          APP_CONFIG.STORAGE_KEY,
+          JSON.stringify({
+            email: state.email,
+            code: state.code,
+            replacementsUsed: state.replacementsUsed,
+            maxReplacements: state.maxReplacements
+          })
+        );
+      } catch (_) {
+        // Gizli sekme veya storage kısıtı durumunda sessizce devam et
+      }
+    }
+
+    function loadLocalSession() {
+      try {
+        const raw = localStorage.getItem(APP_CONFIG.STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && parsed.email && parsed.code) {
+          state.email = String(parsed.email);
+          state.code = String(parsed.code);
+          state.replacementsUsed = Number(parsed.replacementsUsed || 0);
+          state.maxReplacements = Number(parsed.maxReplacements || 2);
+          state.assignedMode = 'existing';
+          el.emailInput.value = state.email;
+          el.joinedCheck.checked = true;
+          markStep1Done();
+          renderAssignedPanel(false);
+        }
+      } catch (_) {
+        // Bozuk yerel veriyi yok say
+      }
+    }
+
+    async function fetchWithTimeout(url, options) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), APP_CONFIG.FETCH_TIMEOUT_MS);
+      try {
+        const res = await fetch(url, { ...options, signal: controller.signal });
+        if (!res.ok) {
+          throw new Error('HTTP ' + res.status);
+        }
+        return await res.json();
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function checkPoolStatus() {
+      if (!isApiConfigured()) {
+        renderStatusChip();
+        return;
+      }
+      try {
+        const data = await fetchWithTimeout(APP_CONFIG.API_URL, {
+          method: 'GET',
+          redirect: 'follow'
+        });
+        if (data && data.ok) {
+          state.poolStatus = {
+            loaded: true,
+            active: Boolean(data.active),
+            expired: Boolean(data.expired),
+            remainingCount: Number(data.remainingCount || 0)
+          };
+          if (typeof data.maxReplacements === 'number') {
+            state.maxReplacements = data.maxReplacements;
+          }
+          renderStatusChip();
+        }
+      } catch (_) {
+        // Sağlık kontrolü başarısız olsa da form yine denenebilir
+      }
+    }
+
+    function mapServerError(data) {
+      const code = data && data.errorCode ? data.errorCode : '';
+      if (code === 'INVALID_EMAIL') return t('errInvalidEmail');
+      if (code === 'EXPIRED') return t('errExpired');
+      if (code === 'OUT_OF_CODES') return t('errOutOfCodes');
+      if (code === 'REPLACEMENT_LIMIT_REACHED') {
+        return t('errReplaceLimit')(data.maxReplacements || state.maxReplacements);
+      }
+      return t('errGeneric');
+    }
+
+    function setClaimLoading(loading) {
+      state.busy = loading;
+      el.btnClaim.disabled = loading;
+      if (loading) {
+        el.btnClaim.innerHTML = `<span class="spinner"></span> ${t('btnClaimLoading')}`;
+      } else {
+        el.btnClaim.textContent = t('btnClaimCode');
+      }
+    }
+
+    function setReplaceLoading(loading) {
+      state.busy = loading;
+      el.btnConfirmReplace.disabled = loading;
+      el.btnCancelReplace.disabled = loading;
+      if (loading) {
+        el.btnConfirmReplace.innerHTML = `<span class="spinner"></span> ${t('btnReplaceLoading')}`;
+      } else {
+        el.btnConfirmReplace.textContent = t('btnConfirmReplaceYes');
+      }
+    }
+
+    async function handleClaimSubmit(ev) {
+      ev.preventDefault();
+      if (state.busy) return;
+      showFormError('');
+
+      if (!isApiConfigured()) {
+        showFormError(t('errApiNotConfigured'));
+        return;
+      }
+
+      if (!el.joinedCheck.checked) {
+        showFormError(t('errNeedJoinCheck'));
+        return;
+      }
+
+      const email = el.emailInput.value.trim().toLowerCase();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        showFormError(t('errInvalidEmail'));
+        el.emailInput.focus();
+        return;
+      }
+
+      setClaimLoading(true);
+      try {
+        // CORS preflight tetiklememek için Content-Type: text/plain kullanıyoruz
+        const data = await fetchWithTimeout(APP_CONFIG.API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ action: 'claim', email }),
+          redirect: 'follow'
+        });
+
+        if (!data || !data.ok) {
+          showFormError(mapServerError(data));
+          showToast(mapServerError(data), 'error');
+          if (data && data.errorCode === 'OUT_OF_CODES') {
+            state.poolStatus = { loaded: true, active: true, expired: false, remainingCount: 0 };
+            renderStatusChip();
+          }
+          return;
+        }
+
+        state.email = email;
+        state.code = String(data.code);
+        state.replacementsUsed = Number(data.replacementsUsed || 0);
+        state.maxReplacements = Number(data.maxReplacements || 2);
+        state.assignedMode = data.alreadyAssigned ? 'existing' : 'new';
+
+        if (typeof data.remainingCount === 'number') {
+          state.poolStatus = {
+            loaded: true,
+            active: true,
+            expired: false,
+            remainingCount: data.remainingCount
+          };
+          renderStatusChip();
+        }
+
+        saveLocalSession();
+        markStep1Done();
+        renderAssignedPanel(true);
+        showToast(
+          data.alreadyAssigned ? t('toastExistingCode') : t('toastCodeReady'),
+          'success'
+        );
+      } catch (_) {
+        showFormError(t('errGeneric'));
+        showToast(t('errGeneric'), 'error');
+      } finally {
+        setClaimLoading(false);
+      }
+    }
+
+    async function handleReplaceConfirm() {
+      if (state.busy || !state.email || !state.code) return;
+      if (!isApiConfigured()) {
+        showToast(t('errApiNotConfigured'), 'error');
+        return;
+      }
+
+      setReplaceLoading(true);
+      try {
+        const data = await fetchWithTimeout(APP_CONFIG.API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            action: 'replace',
+            email: state.email,
+            previousCode: state.code
+          }),
+          redirect: 'follow'
+        });
+
+        if (!data || !data.ok) {
+          showToast(mapServerError(data), 'error');
+          el.replaceConfirmBox.classList.add('hidden');
+          if (data && data.errorCode === 'OUT_OF_CODES') {
+            state.poolStatus = { loaded: true, active: true, expired: false, remainingCount: 0 };
+            renderStatusChip();
+          }
+          return;
+        }
+
+        state.code = String(data.code);
+        state.replacementsUsed = Number(data.replacementsUsed || state.replacementsUsed + 1);
+        state.maxReplacements = Number(data.maxReplacements || state.maxReplacements);
+        state.assignedMode = 'replaced';
+
+        if (typeof data.remainingCount === 'number') {
+          state.poolStatus = {
+            loaded: true,
+            active: true,
+            expired: false,
+            remainingCount: data.remainingCount
+          };
+          renderStatusChip();
+        }
+
+        el.replaceConfirmBox.classList.add('hidden');
+        saveLocalSession();
+        renderAssignedPanel(false);
+        showToast(t('toastReplaced'), 'success');
+      } catch (_) {
+        showToast(t('errGeneric'), 'error');
+      } finally {
+        setReplaceLoading(false);
+      }
+    }
+
+    async function copyCurrentCode() {
+      if (!state.code) return;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(state.code);
+        } else {
+          const area = document.createElement('textarea');
+          area.value = state.code;
+          area.style.position = 'fixed';
+          area.style.opacity = '0';
+          document.body.appendChild(area);
+          area.focus();
+          area.select();
+          document.execCommand('copy');
+          document.body.removeChild(area);
+        }
+        el.btnCopyCode.textContent = t('btnCopied');
+        showToast(t('toastCopied'), 'success');
+        setTimeout(() => {
+          el.btnCopyCode.textContent = t('btnCopy');
+        }, 2000);
+      } catch (_) {
+        const range = document.createRange();
+        range.selectNodeContents(el.promoCodeDisplay);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        showToast(t('toastCopyFallback'));
+      }
+    }
+
+    // Başlatma (Init)
+    function init() {
+      el.btnGroupLogin.href = GROUP_ACCOUNT_CHOOSER_URL;
+      el.btnGroupDirect.href = APP_CONFIG.GOOGLE_GROUP_URL;
+      el.btnPlayStore.href = APP_CONFIG.PLAY_STORE_URL;
+
+      el.btnGroupLogin.addEventListener('click', markStep1Done);
+      el.btnGroupDirect.addEventListener('click', markStep1Done);
+
+      el.btnLangTr.addEventListener('click', () => {
+        state.lang = 'tr';
+        applyTranslations();
+      });
+      el.btnLangEn.addEventListener('click', () => {
+        state.lang = 'en';
+        applyTranslations();
+      });
+
+      el.claimForm.addEventListener('submit', handleClaimSubmit);
+      el.btnCopyCode.addEventListener('click', copyCurrentCode);
+
+      el.btnAskReplace.addEventListener('click', () => {
+        el.replaceConfirmBox.classList.toggle('hidden');
+      });
+      el.btnCancelReplace.addEventListener('click', () => {
+        el.replaceConfirmBox.classList.add('hidden');
+      });
+      el.btnConfirmReplace.addEventListener('click', handleReplaceConfirm);
+
+      // Tarayıcı dili Türkçe değilse varsayılanı EN yap
+      const browserLang = (navigator.language || 'tr').toLowerCase();
+      state.lang = browserLang.startsWith('tr') ? 'tr' : 'en';
+
+      applyTranslations();
+      loadLocalSession();
+      checkPoolStatus();
+    }
+
+    init();
+  </script>
+</body>
+</html>
